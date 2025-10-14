@@ -1,0 +1,19 @@
+{
+    "titulo": "Desenvolvedor .NET Pleno",
+    "grau_escolaridade": "Superior completo em Engenharia de Software, Ciência da Computação ou áreas afins",
+    "conhecimentos_obrigatorios": [
+        "C#",
+        ".NET Core",
+        "APIs REST",
+        "SQL Server",
+        "Git"
+    ],
+    "conhecimentos_desejados": [
+        "Azure",
+        "Docker",
+        "Entity Framework",
+        "CI/CD"
+    ],
+    "tempo_experiencia": "3 anos",
+    "observacoes": "Procuramos alguém com perfil analítico, proativo e boa capacidade de comunicação técnica."
+}
